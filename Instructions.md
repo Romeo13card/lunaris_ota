@@ -1,5 +1,5 @@
- Flashing Instructions
-
+ # Flashing Instructions LunarisAOSP for Redmi 10C/10/Power(fog,wind,rain)
+ 
 ## Clean Flash
 
 1. Reboot to bootloader

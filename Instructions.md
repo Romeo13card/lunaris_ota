@@ -1,4 +1,4 @@
- # Flashing Instructions LunarisAOSP for Redmi 10C/10/Power(fog,wind,rain)
+# # Flashing Instructions LunarisAOSP for Redmi 10C/10/Power(fog,wind,rain)
  
 ## Clean Flash
 

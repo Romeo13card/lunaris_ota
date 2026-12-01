@@ -1,5 +1,6 @@
 Changelog
 =========
-28/11/2026
+01/12/2026
 ---------------
--test OTA
+- Sycnronization with latest source
+- Test OTA

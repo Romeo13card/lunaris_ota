@@ -1,1 +1,30 @@
-.
+{
+  "response": [
+    {
+      "maintainer": "romeo_13card",
+      "oem": "Redmi",
+      "device": "fog",
+      "filename": "Lunaris-AOSP-fog-Community-3.13-GMS-2026120107.zip",
+      "download": "https://sourceforge.net/projects/romeo13card-build/files/LunarisAOSP/fog-wind-rain/GMS/Lunaris-AOSP-fog-Community-3.13-GMS-2026120107.zip/download",
+      "timestamp": 1796107766,
+      "md5": "f6b51402193b39c16498fd3dade082d7",
+      "sha256": "062820d27a28d85f8ff4251e32bdf7f440d6cf5e9eb199ef55166ed98bca0e76",
+      "size": 2341025151,
+      "version": "3.13",
+      "os_patch_level": "2026-11-01",
+      "os_sdk_level": 36,
+      "buildtype": "user",
+      "forum": "",
+      "gapps": "",
+      "firmware": "",
+      "modem": "",
+      "bootloader": "",
+      "recovery": "https://sourceforge.net/projects/romeo13card-build/files/LunarisAOSP/fog-wind-rain/GMS/recovery/boot.img/download",
+      "paypal": "",
+      "telegram": "https://t.me/Romeo13card_builds",
+      "dt": "",
+      "common-dt": "",
+      "kernel": ""
+    }
+  ]
+}
